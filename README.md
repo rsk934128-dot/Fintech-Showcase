@@ -64,9 +64,17 @@ With backend systems and official API access, this platform can evolve into:
 
 ## 📸 Screenshots
 
-> Add screenshots here to show the flight display UI.
+### Flight Itinerary Display – Main Dashboard View
+<!-- Add screenshot here -->
+This screen demonstrates a clean and professional flight itinerary layout designed for TV or large monitor display. It allows passengers and visitors to quickly understand flight schedules without verbal assistance.
 
-(Add screenshots here)
+### Departure & Arrival Information Layout
+<!-- Add screenshot here -->
+A structured view showing departure and arrival details in a clear format. Ideal for travel agency offices, airline counters, and customer waiting areas.
+
+### Flight Status Visualization (Demo)
+<!-- Add screenshot here -->
+This section visually represents flight status such as On Time or Delayed (demo data). It improves transparency and reduces repetitive customer queries.
 
 ---
 
