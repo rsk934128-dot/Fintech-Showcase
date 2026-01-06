@@ -1,55 +1,55 @@
-# ✈️ TakaTrip – Smart Travel & Itinerary Management Platform (Demo)
+# ✈️ Biman Itinerary Display – Flight Information & Display System (Demo)
 
-A modern **travel technology demo platform** designed to showcase how flight itineraries, travel data, and customer-facing travel tools can be organized in a clean and professional system.
+A professional **flight itinerary & information display demo platform** designed for airlines, travel agencies, and airport-facing offices to present flight details clearly and efficiently.
 
-> ⚠️ This is a **demo / proof-of-concept project** created for presentation, learning, and MVP showcase purposes.  
-> It is **not connected to any airline or booking system**.
+> ⚠️ This is a **demo / proof-of-concept project** built for presentation and showcase purposes only.  
+> It is **NOT an official Biman Bangladesh Airlines product** and does not connect to live airline systems.
 
 ---
 
-## 🌍 Project Overview
+## 🧭 Project Overview
 
-**TakaTrip** is a travel-tech demo application that demonstrates how:
+**Biman Itinerary Display** demonstrates how flight-related information can be:
 
-- Flight itineraries can be displayed clearly
-- Travel-related data can be structured
-- Agencies or startups can present travel solutions professionally
+- Displayed on screens (TV / Monitor)
+- Organized for customer-facing environments
+- Presented in a clean, easy-to-understand format
 
-The goal is to show **how a real-world travel platform could look and function** before full production development.
+The platform focuses on **clarity, professionalism, and real-world usability**.
 
 ---
 
 ## 🎯 Key Features
 
 ✔️ Flight itinerary display concept  
-✔️ Clean travel-focused UI  
-✔️ User-friendly layout for customers  
-✔️ Ready structure for future API integration  
-✔️ Ideal for demo, pitch, or MVP presentation  
+✔️ Departure & arrival information layout  
+✔️ Status indicators (On Time / Delayed – demo)  
+✔️ Large-screen friendly UI  
+✔️ Simple & professional design for public viewing  
 
 ---
 
-## 🧳 Who Is This For?
+## 🏢 Who Is This For?
 
-This project is suitable for:
+This demo is ideal for:
 
-- ✈️ **Travel Agencies** – demo before building full system  
-- 🏢 **Corporate Travel Management** – itinerary display concept  
-- 🚀 **Startups** – travel MVP presentation  
-- 🧑‍💻 **Developers** – learning travel-tech UI structure  
-- 📊 **Sales Teams** – visual demo for clients  
+- ✈️ **Airline Offices** – itinerary & notice display  
+- 🏢 **Travel Agencies** – customer-facing flight information  
+- 🕋 **Hajj & Umrah Offices** – group flight display  
+- 🛫 **Airport Counters** – information screens  
+- 📊 **Corporate Travel Desks**  
 
 ---
 
-## 🧩 Possible Real-World Use Cases
+## 🧩 Real-World Applications (With Full Integration)
 
-With full backend & API integration, this platform can evolve into:
+With backend systems and official API access, this platform can evolve into:
 
-- Flight itinerary viewer  
-- Travel booking dashboard  
-- Corporate travel portal  
-- Hajj & Umrah travel management system  
-- Visa & travel document tracking system  
+- Live flight status display  
+- Group-wise Hajj & Umrah flight boards  
+- Airline counter information screens  
+- Office lobby flight display systems  
+- Digital notice boards for travel updates  
 
 ---
 
@@ -57,14 +57,14 @@ With full backend & API integration, this platform can evolve into:
 
 - **Framework:** React / Next.js  
 - **Language:** TypeScript  
-- **UI:** Modern component-based design  
+- **UI Design:** Large-screen optimized layout  
 - **Architecture:** Scalable frontend structure  
 
 ---
 
 ## 📸 Screenshots
 
-> Screenshots can be added here to demonstrate the UI.
+> Add screenshots here to show the flight display UI.
 
 (Add screenshots here)
 
@@ -74,22 +74,28 @@ With full backend & API integration, this platform can evolve into:
 
 This project:
 
-- ❌ Does NOT perform real flight bookings  
-- ❌ Does NOT connect to airline systems  
-- ❌ Does NOT process payments  
+- ❌ Does NOT fetch real-time airline data  
+- ❌ Does NOT connect to Biman or any airline API  
+- ❌ Does NOT perform ticketing or booking  
 
-All data shown is **sample / mock data** for demonstration only.
+All displayed information is **mock / sample data** used for demonstration only.
+
+All airline names and references belong to their respective owners.
 
 ---
 
 ## 💡 Why This Project Matters
 
-Many travel businesses struggle to explain their system idea to clients.
+In many travel offices and counters, passengers face confusion due to:
 
-**TakaTrip solves that gap by:**
-- Showing the idea visually  
-- Making the concept easy to understand  
-- Helping decision-makers see future potential  
+- Verbal announcements  
+- Manual explanations  
+- Lack of clear visual information  
+
+**Biman Itinerary Display** shows how a simple digital screen can:
+- Reduce confusion  
+- Improve professionalism  
+- Enhance customer experience  
 
 ---
 
@@ -103,12 +109,12 @@ AI • Travel • Fintech Technology Solutions
 
 ---
 
-## 🤝 Need a Custom Travel Platform?
+## 🤝 Need a Custom Flight Display System?
 
 I build:
-- Travel demo platforms  
-- Flight & itinerary systems  
-- Corporate travel dashboards  
-- AI-powered travel tools  
+- Flight & itinerary display systems  
+- Travel office digital boards  
+- Hajj & Umrah group management displays  
+- Custom travel-tech demo platforms  
 
-📩 Contact me for collaboration or custom development.
+📩 Contact me for demo or customization.
