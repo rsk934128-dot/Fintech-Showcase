@@ -1,6 +1,7 @@
 'use client';
 
-import { useFormState, useFormStatus } from 'react-dom';
+import { useActionState } from 'react';
+import { useFormStatus } from 'react-dom';
 import { handleSummarizeApi } from '@/app/actions';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
@@ -28,7 +29,7 @@ type SummarizeSectionProps = {
 };
 
 export function SummarizeSection({ documentation }: SummarizeSectionProps) {
-  const [state, formAction] = useFormState(handleSummarizeApi, initialState);
+  const [state, formAction] = useActionState(handleSummarizeApi, initialState);
 
   return (
     <Card>

@@ -1,6 +1,7 @@
 'use client';
 
-import { useFormState, useFormStatus } from 'react-dom';
+import { useActionState } from 'react';
+import { useFormStatus } from 'react-dom';
 import { handleExplainApi } from '@/app/actions';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Textarea } from '@/components/ui/textarea';
@@ -23,7 +24,7 @@ function SubmitButton() {
 }
 
 export function ExplainSection() {
-  const [state, formAction] = useFormState(handleExplainApi, initialState);
+  const [state, formAction] = useActionState(handleExplainApi, initialState);
 
   return (
     <Card>
